@@ -1,0 +1,18 @@
+name = "libdummy"
+version = "1.0.0"
+description = "A dummy library dependency for testing Raven"
+target_arch = "x86_64"
+dependencies = []
+
+source_url = "https://mirrors.kernel.org/gnu/hello/hello-2.10.tar.gz"
+sha256_sum = "31e066137a962676e89f69d1b65382de95a7ef7d914b8cb956f41ea72e0f516b"
+
+build_commands = [
+    "echo 'Simulating library compilation...'"
+]
+
+install_commands = [
+    "echo 'Installing libdummy...'",
+    "mkdir -p /out/usr/lib",
+    "touch /out/usr/lib/libdummy.so"
+]

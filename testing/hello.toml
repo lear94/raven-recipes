@@ -1,0 +1,20 @@
+name = "hello"
+version = "2.10.0"
+description = "GNU Hello - The classic test package"
+target_arch = "x86_64"
+
+dependencies = ["libdummy"]
+
+source_url = "https://mirrors.kernel.org/gnu/hello/hello-2.10.tar.gz"
+sha256_sum = "31e066137a962676e89f69d1b65382de95a7ef7d914b8cb956f41ea72e0f516b"
+
+build_commands = [
+    "echo 'Configuring hello...'",
+    "./configure --prefix=/usr",
+    "make -j$(nproc)"
+]
+
+install_commands = [
+    "echo 'Installing hello binary...'",
+    "make install"
+]
